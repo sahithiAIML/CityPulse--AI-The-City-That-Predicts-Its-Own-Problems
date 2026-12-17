@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CityPulse AI | Smart City Intelligence</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080d19;
+            color: white;
+        }
+
+        header {
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1b2940;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #00e5ff;
+        }
+
+        nav a {
+            color: #dce8f5;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            min-height: 80vh;
+            padding: 100px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: radial-gradient(circle at 80% 30%, #18335c, #080d19 55%);
+        }
+
+        .tag {
+            color: #00e5ff;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: clamp(42px, 7vw, 75px);
+            max-width: 850px;
+            line-height: 1.1;
+        }
+
+        h1 span {
+            color: #00e5ff;
+        }
+
+        .hero p {
+            color: #aabbd0;
+            max-width: 650px;
+            font-size: 18px;
+            line-height: 1.7;
+            margin: 25px 0;
+        }
+
+        .button {
+            display: inline-block;
+            width: fit-content;
+            padding: 15px 28px;
+            background: #00d9f5;
+            color: #07111d;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 70px 8%;
+        }
+
+        .section-title {
+            font-size: 35px;
+            margin-bottom: 15px;
+            color: #00e5ff;
+        }
+
+        .description {
+            color: #aabbd0;
+            line-height: 1.7;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            padding: 30px;
+            background: #111d30;
+            border: 1px solid #263b58;
+            border-radius: 15px;
+        }
+
+        .card h3 {
+            color: #00e5ff;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #b3c2d4;
+            line-height: 1.6;
+        }
+
+        .about {
+            background: #0d1728;
+        }
+
+        footer {
+            padding: 30px;
+            text-align: center;
+            color: #91a4ba;
+            border-top: 1px solid #263b58;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            .hero {
+                padding: 75px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CITYPULSE AI</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="tag">SMART CITY INTELLIGENCE PLATFORM</div>
+
+    <h1>The City That <span>Predicts</span> Its Own Problems.</h1>
+
+    <p>
+        CityPulse AI is an intelligent urban infrastructure monitoring
+        platform designed to support smarter cities through satellite
+        imagery, geographic intelligence and AI-powered risk analysis.
+    </p>
+
+    <a href="#features" class="button">Explore CityPulse AI</a>
+</div>
+
+<section id="features">
+    <h2 class="section-title">Our Intelligence Modules</h2>
+
+    <p class="description">
+        A unified approach to understanding urban infrastructure challenges.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Road Intelligence</h3>
+            <p>Designed to support road-condition monitoring and damage analysis.</p>
+        </div>
+
+        <div class="card">
+            <h3>Water Intelligence</h3>
+            <p>Designed to identify unusual water-flow and pressure patterns.</p>
+        </div>
+
+        <div class="card">
+            <h3>Flood Intelligence</h3>
+            <p>Uses geographic and environmental information to support flood-risk assessment.</p>
+        </div>
+
+        <div class="card">
+            <h3>Satellite Intelligence</h3>
+            <p>Uses satellite imagery to support urban observation and analysis.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">Our Vision</h2>
+
+    <p class="description">
+        Our vision is to help urban authorities understand infrastructure
+        risks, prioritise maintenance and build safer, smarter and more
+        sustainable cities.
+
+        CityPulse AI is currently a developing prototype, with future
+        plans for automated data integration and predictive AI models.
+    </p>
+</section>
+
+<footer>
+    © 2026 CityPulse AI | The City That Predicts Its Own Problems
+</footer>
+
+</body>
+</html>
